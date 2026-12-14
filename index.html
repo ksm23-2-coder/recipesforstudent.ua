@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Що приготувати студенту? — Головна</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Що приготувати студенту?</h1>
+      <p class="subtitle">Прості, швидкі та бюджетні страви для навчання, сесії й гуртожитку</p>
+      <nav class="nav">
+        <a href="index.html" class="active">Головна</a>
+        <a href="recipes.html">Каталог рецептів</a>
+        <a href="tips.html">Поради на кухні</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>Смачно без зайвих витрат часу та грошей</h2>
+      <p>
+        Коли часу обмаль, а стипендія або бюджет обмежений, хочеться приготувати щось ситне
+        з базових продуктів. На цьому сайті зібрано 6 простих рецептів із чітким переліком
+        інгредієнтів і покроковою інструкцією.
+      </p>
+      <a href="recipes.html" class="btn">Перейти до всіх рецептів</a>
+    </section>
+
+    <section>
+      <h2>Швидка таблиця страв</h2>
+      <table class="recipe-table">
+        <thead>
+          <tr>
+            <th>Страва</th>
+            <th>Час приготування</th>
+            <th>Складність</th>
+            <th>Основні продукти</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Макарони з сиром і яйцем</td>
+            <td>15 хв</td>
+            <td>Легка</td>
+            <td>Макарони, твердий сир, яйце, масло</td>
+          </tr>
+          <tr>
+            <td>Гречка з курячим філе та овочами</td>
+            <td>25 хв</td>
+            <td>Легка</td>
+            <td>Гречка, куряче філе, цибуля, морква</td>
+          </tr>
+          <tr>
+            <td>Омлет із зеленню та помідорами</td>
+            <td>12 хв</td>
+            <td>Дуже легка</td>
+            <td>Яйця, молоко, помідор, зелень</td>
+          </tr>
+          <tr>
+            <td>Ліниві вареники з сиром</td>
+            <td>20 хв</td>
+            <td>Легка</td>
+            <td>Кисломолочний сир, яйце, борошно, цукор</td>
+          </tr>
+          <tr>
+            <td>Швидкий суп із плавленим сирком</td>
+            <td>25 хв</td>
+            <td>Легка</td>
+            <td>Картопля, плавлений сирок, морква, сухарики</td>
+          </tr>
+          <tr>
+            <td>Тушкована картопля з грибами</td>
+            <td>30 хв</td>
+            <td>Середня</td>
+            <td>Картопля, печериці, цибуля, сметана</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Навчальний проєкт «Що приготувати студенту?» • HTML5 та CSS3</p>
+    </div>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Що приготувати студенту? — Каталог рецептів</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Каталог рецептів</h1>
+      <p class="subtitle">6 перевірених страв із доступних інгредієнтів</p>
+      <nav class="nav">
+        <a href="index.html">Головна</a>
+        <a href="recipes.html" class="active">Каталог рецептів</a>
+        <a href="tips.html">Поради на кухні</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="cards-grid">
+
+      <!-- Рецепт 1 -->
+      <article class="recipe-card">
+        <img src="https://vitok.ua/home/articles/item_36/gallery/mak1.jpg" alt="Макарони з сиром і яйцем">
+        <div class="card-body">
+          <h2>Макарони з сиром і яйцем</h2>
+          <p class="meta"><strong>Час:</strong> 15 хв • <strong>Складність:</strong> Легка</p>
+          <p class="desc">Ситно, швидко та без складних соусів — ідеально після пар.</p>
+
+          <h3>Інгредієнти:</h3>
+          <ul class="ingredients">
+            <li>Макарони — 150 г</li>
+            <li>Яйце — 1 шт.</li>
+            <li>Твердий сир — 50 г</li>
+            <li>Вершкове масло — 15 г</li>
+            <li>Сіль, перець — за смаком</li>
+          </ul>
+
+          <h3>Приготування:</h3>
+          <ol class="steps">
+            <li>Відваріть макарони у підсоленій воді до готовності та злийте воду.</li>
+            <li>Додайте вершкове масло й перемішайте.</li>
+            <li>Влийте збите яйце та швидко перемішайте, щоб воно загусло від тепла.</li>
+            <li>Посипте тертим сиром і подавайте до столу.</li>
+          </ol>
+        </div>
+      </article>
+
+      <!-- Рецепт 2 -->
+      <article class="recipe-card">
+        <img src="https://klopotenko.com/wp-content/uploads/2025/05/grechka-z-kurkoyu-img-1.jpg?v=1773335409" alt="Гречка з курячим філе та овочами">
+        <div class="card-body">
+          <h2>Гречка з курячим філе та овочами</h2>
+          <p class="meta"><strong>Час:</strong> 25 хв • <strong>Складність:</strong> Легка</p>
+          <p class="desc">Повноцінний обід із білком та овочами на 1–2 порції.</p>
+
+          <h3>Інгредієнти:</h3>
+          <ul class="ingredients">
+            <li>Гречана крупа — 100 г</li>
+            <li>Куряче філе — 150 г</li>
+            <li>Морква та цибуля — по 0,5 шт.</li>
+            <li>Олія — 1 ст. ложка</li>
+            <li>Сіль, спеції — за смаком</li>
+          </ul>
+
+          <h3>Приготування:</h3>
+          <ol class="steps">
+            <li>Промийте гречку та залийте водою у пропорції 1:2, поставте варити.</li>
+            <li>Наріжте філе й овочі невеликими шматочками.</li>
+            <li>Обсмажте філе на олії 5–7 хвилин, додайте овочі й тушкуйте ще 5 хвилин.</li>
+            <li>Змішайте з готовою гречкою та прогрійте разом 2 хвилини.</li>
+          </ol>
+        </div>
+      </article>
+
+      <!-- Рецепт 3 -->
+      <article class="recipe-card">
+        <img src="https://yakulinar.com.ua/wp-content/uploads/2026/10/%D0%B4%D1%96%D1%94%D1%82%D0%B8%D1%87%D0%BD%D0%B8%D0%B9-%D0%BE%D0%BC%D0%BB%D0%B5%D1%82.png" alt="Омлет із зеленню та помідорами">
+        <div class="card-body">
+          <h2>Омлет із зеленню та помідорами</h2>
+          <p class="meta"><strong>Час:</strong> 12 хв • <strong>Складність:</strong> Дуже легка</p>
+          <p class="desc">Швидкий сніданок або легка вечеря за кілька хвилин.</p>
+
+          <h3>Інгредієнти:</h3>
+          <ul class="ingredients">
+            <li>Яйця — 2–3 шт.</li>
+            <li>Молоко — 3 ст. ложки</li>
+            <li>Помідор — 0,5 шт.</li>
+            <li>Зелень і сіль — за смаком</li>
+            <li>Олія або масло — 1 ч. ложка</li>
+          </ul>
+
+          <h3>Приготування:</h3>
+          <ol class="steps">
+            <li>Збийте яйця з молоком і сіллю виделкою або вінчиком.</li>
+            <li>Наріжте помідор кубиками, а зелень подрібніть.</li>
+            <li>Вилийте суміш на розігріту пательню, викладіть помідори й накрийте кришкою.</li>
+            <li>Готуйте на слабкому вогні 5–7 хвилин, посипте зеленню перед подачею.</li>
+          </ol>
+        </div>
+      </article>
+
+      <!-- Рецепт 4 -->
+      <article class="recipe-card">
+        <img src="https://klopotenko.com/wp-content/uploads/2019/02/linuvi-vareniki-z-jogurtovym-sousom_sitewebukr-1000x600.jpg" alt="Ліниві вареники з сиром">
+        <div class="card-body">
+          <h2>Ліниві вареники з сиром</h2>
+          <p class="meta"><strong>Час:</strong> 20 хв • <strong>Складність:</strong> Легка</p>
+          <p class="desc">Домашній смак без довгого ліплення кожного вареника.</p>
+
+          <h3>Інгредієнти:</h3>
+          <ul class="ingredients">
+            <li>Кисломолочний сир — 200 г</li>
+            <li>Яйце — 1 шт.</li>
+            <li>Борошно — 3–4 ст. ложки</li>
+            <li>Цукор — 1 ст. ложка, дрібка солі</li>
+          </ul>
+
+          <h3>Приготування:</h3>
+          <ol class="steps">
+            <li>Змішайте сир, яйце, цукор і сіль до однорідної маси.</li>
+            <li>Всипте борошно та замісіть м’яке тісто.</li>
+            <li>Сформуйте «ковбаску» й наріжте на шматочки.</li>
+            <li>Варіть у киплячій воді 2–3 хвилини після спливання.</li>
+          </ol>
+        </div>
+      </article>
+
+      <!-- Рецепт 5 -->
+      <article class="recipe-card">
+        <img src="https://klopotenko.com/wp-content/uploads/2025/11/curry-soup-with-croutons-2024-09-24-06-23-28-utc-1-img-999x600.jpg" alt="Швидкий суп із плавленим сирком">
+        <div class="card-body">
+          <h2>Швидкий суп із плавленим сирком</h2>
+          <p class="meta"><strong>Час:</strong> 25 хв • <strong>Складність:</strong> Легка</p>
+          <p class="desc">Ніжний кремовий суп із мінімуму продуктів.</p>
+
+          <h3>Інгредієнти:</h3>
+          <ul class="ingredients">
+            <li>Плавлений сирок — 1 шт. (90–100 г)</li>
+            <li>Картопля — 2 шт.</li>
+            <li>Морква — 0,5 шт.</li>
+            <li>Вода — 1 л, сіль, лавровий лист</li>
+          </ul>
+
+          <h3>Приготування:</h3>
+          <ol class="steps">
+            <li>Наріжте картоплю кубиками, натріть моркву та покладіть у киплячу воду.</li>
+            <li>Варіть 12–15 хвилин до м’якості картоплі.</li>
+            <li>Натріть плавлений сирок і додайте в каструлю, помішуючи до розчинення.</li>
+            <li>Посоліть, додайте спеції та проваріть ще 2–3 хвилини.</li>
+          </ol>
+        </div>
+      </article>
+
+      <!-- Рецепт 6 -->
+      <article class="recipe-card">
+        <img src="https://www.tablycjakalorijnosti.com.ua/file/image/foodstuff/d721b6b443b43f86/0385ab248f5741918c54c8be7acd76d5" alt="Тушкована картопля з грибами">
+        <div class="card-body">
+          <h2>Тушкована картопля з грибами</h2>
+          <p class="meta"><strong>Час:</strong> 30 хв • <strong>Складність:</strong> Середня</p>
+          <p class="desc">Ароматна домашня страва, якої вистачить на кілька прийомів їжі.</p>
+
+          <h3>Інгредієнти:</h3>
+          <ul class="ingredients">
+            <li>Картопля — 3–4 шт.</li>
+            <li>Печериці — 150 г</li>
+            <li>Цибуля — 1 шт.</li>
+            <li>Сметана — 2 ст. ложки, олія, сіль, перець</li>
+          </ul>
+
+          <h3>Приготування:</h3>
+          <ol class="steps">
+            <li>Наріжте цибулю й гриби та обсмажте на олії 6–8 хвилин.</li>
+            <li>Додайте нарізану картоплю та трохи води або бульйону.</li>
+            <li>Тушкуйте під кришкою 15–18 хвилин до готовності картоплі.</li>
+            <li>Додайте сметану, сіль і перець, перемішайте й прогрійте ще 3 хвилини.</li>
+          </ol>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Навчальний проєкт «Що приготувати студенту?» • HTML5 та CSS3</p>
+    </div>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Що приготувати студенту? — Поради на кухні</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Поради на кухні</h1>
+      <p class="subtitle">Як економити час, продукти та бюджет</p>
+      <nav class="nav">
+        <a href="index.html">Головна</a>
+        <a href="recipes.html">Каталог рецептів</a>
+        <a href="tips.html" class="active">Поради на кухні</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="tips-box">
+      <h2>Базовий набір продуктів на тиждень</h2>
+      <ul class="ingredients">
+        <li>Крупи та макарони: гречка, рис, вівсянка, макарони</li>
+        <li>Білок: яйця, куряче філе або консервована квасоля/тунець</li>
+        <li>Овочі: картопля, морква, цибуля, сезонні овочі або заморожені суміші</li>
+        <li>Молочні продукти: молоко, твердий або плавлений сир, сметана</li>
+        <li>База: олія, сіль, чорний перець, улюблені спеції, хліб</li>
+      </ul>
+    </section>
+
+    <section class="tips-box">
+      <h2>Як готувати швидше та зручніше</h2>
+      <ol class="steps">
+        <li>Складайте список покупок перед походом у магазин, щоб не брати зайвого.</li>
+        <li>Готуйте крупи чи гарніри одразу на 2–3 порції, якщо є холодильник.</li>
+        <li>Спочатку підготуйте всі інгредієнти (наріжте, відміряйте), а потім вмикайте плиту.</li>
+        <li>Мийте посуд одразу під час приготування, щоб не накопичувалась гора тарілок.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Навчальний проєкт «Що приготувати студенту?» • HTML5 та CSS3</p>
+    </div>
+  </footer>
+</body>
+</html>
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  background-color: #f6f7f9;
+  color: #222;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.site-header {
+  background-color: #2b593f;
+  color: #fff;
+  padding: 24px 0;
+  margin-bottom: 28px;
+}
+
+.site-header h1 {
+  font-size: 2rem;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #dcebe2;
+  margin-bottom: 16px;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.nav a:hover,
+.nav a.active {
+  background-color: #f4a226;
+  color: #1b1b1b;
+  font-weight: bold;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+h2 {
+  margin-bottom: 14px;
+  color: #2b593f;
+}
+
+.intro,
+.tips-box {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.intro p {
+  margin-bottom: 16px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #2b593f;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background-color: #1f422e;
+}
+
+.recipe-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.recipe-table th,
+.recipe-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.recipe-table th {
+  background-color: #2b593f;
+  color: #fff;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.recipe-card {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  display: flex;
+  flex-direction: column;
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 18px;
+}
+
+.card-body h2 {
+  font-size: 1.25rem;
+  margin-bottom: 6px;
+}
+
+.meta {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.desc {
+  margin-bottom: 12px;
+}
+
+.card-body h3 {
+  font-size: 1rem;
+  margin: 12px 0 6px;
+  color: #222;
+}
+
+.ingredients,
+.steps {
+  padding-left: 20px;
+}
+
+.ingredients li,
+.steps li {
+  margin-bottom: 4px;
+}
+
+.site-footer {
+  background-color: #222;
+  color: #ddd;
+  text-align: center;
+  padding: 16px 0;
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .site-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .recipe-table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+<nav class="nav">
+  <a href="index.html" target="_blank">Головна</a>
+  <a href="recipes.html" target="_blank">Каталог рецептів</a>
+  <a href="tips.html" target="_blank">Поради на кухні</a>
+</nav>
